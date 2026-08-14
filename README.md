@@ -117,7 +117,7 @@ Este servicio puede desplegarse fácilmente en Render, Railway o Fly.io:
 1. Subir el repositorio a GitHub.
 2. En Render → "New Web Service" → conectar el repo.
 3. Build command: `pip install -r requirements.txt`
-4. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
+4. Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 5. No requiere variables de entorno adicionales.
 
 *(Si se despliega, agregar aquí la URL pública, por ejemplo: `https://leads-service.onrender.com/leads`)*
